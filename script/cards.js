@@ -1,29 +1,30 @@
 console.log("Cards Cargado");
 const dataCards = [
     {
-        "tittle": "Promocion del año",
-        "url_imagen": "",
-        "desc": "La mejor promocion del año!!",
+        "tittle": "Componentes",
+        "url_imagen": "./img/componentes_imagen.jpg",
+        "desc": "Encontraras una amplia variedad de Componentes para tu computadora!!",
         "cta": "Mostrar mas...",
-        "link": "",
+        "link": "./componentes.php",
 
     },
      {
         "tittle": "Promociones del mes",
-        "url_imagen": "",
-        "desc": "Ofertas unicas!!",
+        "url_imagen": "./img/promocion_del_mes.png",
+        "desc": "Ofertas unicas!! que NO conseguiras en Otro lado",
         "cta": "Mostrar mas...",
-        "link": "",
+        "link": "./ofertas.php",
 
     },
       {
-        "tittle": "Outlet",
-        "url_imagen": "",
-        "desc": "Perfectas condiciones!!",
+        "tittle": "Perifericos",
+        "url_imagen": "./img/perifericos_imagen.png",
+        "desc": "Aqui encontraras una amplia variedad de Perifericos para tu computadora o consola",
         "cta": "Mostrar mas...",
-        "link": "",
+        "link": "./perifericos.php",
 
     }
+    
 ];
 
 (function () {
@@ -42,7 +43,7 @@ const dataCards = [
 
         tplCardItem: function (item, index) {
             return(
-                `<div class='card-item id='card-number-${index}'
+                `<div class='card-item id='card-number-${index}'>
                 <img src='${item.url_imagen}'>
                 <div class='card-info'>
                     <p class='card-tittle'>${item.tittle}</p>

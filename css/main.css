@@ -46,6 +46,92 @@ menu
     box-shadow: 4px 4px 8px 0 black;
 }
 
+
+.card-list{
+    background-color: antiquewhite;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    pad: 20px 0 ;
+}
+
+.card-item{
+    border: 1px solid black;
+    width: 30%;
+    height: auto;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0 10px;
+    box-shadow: 4px 4px 8px 0 black;
+}
+
+.card-item:hover{
+    transform: scale(1.01);
+}
+
+.card-item img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.card-info{
+    height: auto;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.card-tittle{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 20px;
+}
+
+.card-desc{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    font-size: 15px;
+    text-align: justify;
+    margin-top: 15px;
+
+}
+
+.card-cta{
+    width: 120px;
+    height: 30px;
+    background-color: rgb(36, 37, 37);
+    color: white;
+    border: 3px solid black;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 3px 3px 6px 0 black;
+    text-decoration: none;
+}
+
+.card-cta:hover{
+    transform: scale(1.01) translateX(2px) translateY(-2);
+
+}
+
 @media screen and (max-width: 1000px) {
     .menu-container{
         height: 100%;
@@ -88,31 +174,25 @@ menu
         display: flex;
     }
    
+    .card-item{
+        width: 90%;
+        margin: 50px;
+    }
     
-}
+    .card-tittle{
+        font-size: 70px;
+    }
+    
+    .card-desc{
+        font-size: 50px;
+        height: auto;
+    }
 
-.card-list{
-    background-color: antiquewhite;
-    width: 100%;
-    height: auto;
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    flex-wrap: wrap;
-    pad: 20px 0 ;
-}
-
-.card-item{
-    border: 1px solid black;
-    width: 30%;
-    height: auto;
-    border-radius: 10px;
-    overflow: hidden;
-    margin: 0 10px;
-    box-shadow: 0 0 0 0 black;
-}
-
-.card-item img{
-    width: 100;
-    height: auto;
+    .card-cta{
+        width: auto;
+        height: auto;
+        font-size: 50px;
+        padding: 20px;
+        margin: 50px 0 30px 30px;
+    }
 }
